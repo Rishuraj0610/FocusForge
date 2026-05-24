@@ -1,0 +1,6 @@
+{
+  "name": "BePresent",
+  "description": "A premium focus and screen time tracker with gamification, streaks, and smart AI coach recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
